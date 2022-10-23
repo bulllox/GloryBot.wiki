@@ -1,6 +1,6 @@
 To show last subs / follower / spell here a little help
 
-### Last Sub
+### Widget
 
 - Add new Text Source 
 - Choose From File
